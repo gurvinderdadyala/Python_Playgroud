@@ -1,6 +1,7 @@
 # Minimal Python AI Agent
 
 A tiny OpenAI-based agent that reads user input and prints model responses.
+It demonstrates how to wire a small command-line loop to an OpenAI model and process text interaction.
 
 ## Requirements
 
