@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pipenv
+Pipfile.lock
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+\.venv/
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+.idea/
